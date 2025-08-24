@@ -1,0 +1,5 @@
+
+.cm-studio .handle{ cursor:move; }
+.cm-studio .list-group-item .dashicons{ line-height: 1.6; }
+.cm-studio .cm-p-thumb{ flex: 0 0 auto; }
+.cm-lock{ overflow:hidden; }
